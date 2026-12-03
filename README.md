@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile.svg?v=6ca2c62710" width="100%">
+<img src="./profile.svg?v=de968e4854" width="100%">
 
 <br>
 
